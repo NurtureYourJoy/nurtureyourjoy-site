@@ -8,8 +8,8 @@ const SITE = "https://nurtureyourjoy.net";
 
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(ROOT + "/js/products.js", "utf8") +
-  ";this.C=COLLECTIONS;this.N=STANDARD_NOTES;this.H=HAND_PAINTED_NOTE;this.S=SHOW_NOTE;this.R=RETURN_NOTE;", ctx);
-const COLLECTIONS = ctx.C, STD = ctx.N, HAND = ctx.H, SHOW = ctx.S, RET = ctx.R;
+  ";this.C=COLLECTIONS;this.N=STANDARD_NOTES;this.H=HAND_PAINTED_NOTE;this.S=SHOW_NOTE;this.R=RETURN_NOTE;this.SO=SOLD_OUT_NOTE;", ctx);
+const COLLECTIONS = ctx.C, STD = ctx.N, HAND = ctx.H, SHOW = ctx.S, RET = ctx.R, SOLD_NOTE = ctx.SO;
 
 const SHOP_CLIPS = {
   "western": { v: "P5-WantedJoy", cap: "Henry puts up the poster" },
@@ -103,7 +103,7 @@ const optHref = (c, item, o) => o.buyLink || ("mailto:nurtureyourjoy2026@gmail.c
   "&body=" + encodeURIComponent("Hi Wendy,\n\nI'd love to order the \"" + item.name + "\" in " + o.label + " from the " + c.name + " collection.\n\nPlease let me know availability and next steps.\n\nThank you!"));
 const optHtml = (c, item) => !(item.options && item.options.length) ? "" :
   `<label class="opt-wrap"><span class="opt-label">${esc(item.optionLabel || "Choose an option")}</span><select class="opt-select" aria-label="${esc(item.optionLabel || "Choose an option")}"><option value="" selected disabled>Select&hellip;</option>` +
-  item.options.map(o => `<option value="${esc(o.label)}" data-href="${esc(optHref(c, item, o))}" data-buy="${o.buyLink ? 1 : 0}">${esc(o.label)}</option>`).join("") +
+  item.options.map(o => `<option value="${esc(o.label)}" data-href="${esc(optHref(c, item, o))}" data-buy="${o.buyLink ? 1 : 0}"${o.soldOut ? " disabled" : ""}>${esc(o.label)}${o.soldOut ? " (sold out)" : (o.stock > 0 && o.stock <= 3 ? ` (only ${o.stock} left)` : "")}</option>`).join("") +
   `</select></label><div class="opt-msg" role="alert"></div>`;
 
 COLLECTIONS.forEach(c => {
@@ -129,10 +129,11 @@ COLLECTIONS.forEach(c => {
     const label = item.name + (/birdhouse|feeder|carry|kit/i.test(item.name) ? "" : /^(bird-feeders|garden-carry-alls|birdhouse-kit|cedar-boxes)$/.test(c.id) ? "" : " birdhouse");
     return `
       <div class="piece${item.soldOut ? " is-sold" : ""}${item.comingSoon ? " is-soon" : ""}" id="${id}"${files.length > 1 ? ` data-files="${files.map(f => imgPath(c, f)).join("|")}"` : ""}${item.video360 ? ` data-video="assets/products/${c.id}/${item.video360}.mp4" data-poster="assets/products/${c.id}/${item.video360}-poster.webp"` : ""}>
-        <div class="frame"><img loading="lazy" decoding="async" src="${imgPath(c, files[0])}" alt="${esc(label)}, handmade ${esc(c.name)} collection${s.keywords ? ", also known as a bandsaw box" : ""}, Nurture Your Joy">${item.soldOut ? '<span class="sold-badge">Sold out<br><small>More coming soon</small></span>' : ""}</div>${files.length > 1 ? `
+        <div class="frame"><img loading="lazy" decoding="async" src="${imgPath(c, files[0])}" alt="${esc(label)}, handmade ${esc(c.name)} collection${s.keywords ? ", also known as a bandsaw box" : ""}, Nurture Your Joy">${item.soldOut ? `<span class="sold-badge">Sold out<br><small>${SOLD_NOTE}</small></span>` : ""}</div>${files.length > 1 ? `
         <div class="thumbs">${files.map((f, i) => `<button class="thumb${i === 0 ? " is-active" : ""}" data-i="${i}" aria-label="View ${i + 1}"><img loading="lazy" decoding="async" width="90" height="90" src="${imgPath(c, f).replace(/\/([^\/]+)$/, "/thumbs/$1")}" alt=""></button>`).join("")}${item.video360 ? `<button class="vthumb" aria-label="Watch the 360 degree view"><img loading="lazy" decoding="async" width="90" height="90" src="assets/products/${c.id}/thumbs/${item.video360}.webp" alt=""><span>360&deg;</span></button>` : ""}</div>` : ""}
         <div class="info"><h3 style="font-size:1.25rem;margin:0 0 6px;">${esc(item.name)}</h3>
           <div class="price">$${item.price.toFixed(0)}</div>
+          ${!item.soldOut && item.stock > 0 && item.stock <= 3 ? `<div class="stock-note">Only ${item.stock} left</div>` : ""}${item.soldOut ? `<div class="stock-note is-out">Sold out &middot; ${SOLD_NOTE}</div>` : ""}
           ${item.blurb ? `<p class="blurb">${item.blurb}</p>` : ""}
           ${item.shipping ? `<div class="ship-note">${esc(item.shipping)}</div>` : ""}
           ${optHtml(c, item)}
@@ -225,6 +226,7 @@ ${headerHtml}
 
 <section class="section collection-section" style="padding-top:150px;padding-bottom:0;">
   <div class="wrap">
+    <p class="ship-banner"><strong>Order by December 13</strong> for Christmas delivery. In-stock pieces ship within 2 days of ordering.</p>
     ${henryBlock}
     <div class="section-head">
       <div class="txt">

@@ -11,11 +11,14 @@
       inquiry instead, so the site is always fully functional.
    ========================================================================== */
 
+/* Shipping + holiday cutoff line used on every collection. */
+const SHIP_NOTE = "In stock and ready to go: your order ships within 2 days of ordering. Order by December 13 for Christmas delivery (contiguous US).";
+
 /* Notes appended to every collection's description, in this order. */
 const STANDARD_NOTES = [
   "Finished with a marine-grade sealant, built to last for years to come.",
   "Colors may vary slightly from the photos shown.",
-  "Please allow 2 weeks for shipping and handling."
+  SHIP_NOTE
 ];
 /* Last line under every collection (raw HTML). */
 const RETURN_NOTE = '30-day return policy for a full refund. <a href="returns.html">See details</a>.';
@@ -35,7 +38,7 @@ const COLLECTIONS = [
       "No two boxes are alike. Each one is shaped by the cedar log it came from, so the height and width vary, and the grain and color are all one of a kind.",
       "You can't pick a specific box. Each order is a surprise, and we'll choose a beautiful one and send it to you.",
       "These make great gifts.",
-      "Please allow 2 weeks for shipping and handling."
+      SHIP_NOTE
     ],
     cover: "assets/collections-hero/hero-cedar-boxes.jpg",
     status: "live",
@@ -112,7 +115,6 @@ const COLLECTIONS = [
       { files: ["wh-mlg-1.jpg", "wh-mlg-2.jpg", "wh-mlg-3.jpg", "wh-mlg-4.jpg", "wh-mlg-n-f.jpg", "wh-mlg-n-3q.jpg", "wh-mlg-n-3q2.jpg", "wh-mlg-n-s.jpg", "wh-mlg-n-b.jpg", "wh-mlg-n-o.jpg", "wh-mlg-n-o2.jpg", "wh-mlg-n-o3.jpg", "wh-mlg-n-o4.jpg", "wh-mlg-n-size.jpg", "wh-mlg-n-bottom.jpg"], video360: "wh-mlg-n-360", name: "Whimsical Cottage, Magenta & Lime Green", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/eVq7sEe2x43c5OC5Rsbwk0U" },
       { files: ["wh-pt-1.jpg", "wh-pt-2.jpg", "wh-pt-3.jpg", "wh-pt-4.jpg", "wh-pt-n-f.jpg", "wh-pt-n-3q.jpg", "wh-pt-n-3q2.jpg", "wh-pt-n-s.jpg", "wh-pt-n-b.jpg", "wh-pt-n-o.jpg", "wh-pt-n-o2.jpg", "wh-pt-n-o3.jpg", "wh-pt-n-o4.jpg", "wh-pt-n-size.jpg", "wh-pt-n-bottm.jpg"], video360: "wh-pt-n-360", name: "Whimsical Cottage, Purple & Teal", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/8x2bIUf6B43c2Cq6Vwbwk0V" },
       { files: ["wh-bt-1.jpg", "wh-bt-2.jpg", "wh-bt-3.jpg", "wh-bt-4.jpg", "wh-bt-n-f.jpg", "wh-bt-n-3q.jpg", "wh-bt-n-s.jpg", "wh-bt-n-s2.jpg", "wh-bt-n-b.jpg", "wh-bt-n-o.jpg", "wh-bt-n-o2.jpg", "wh-bt-n-o3.jpg", "wh-bt-n-size.jpg", "wh-bt-n-bottom.jpg"], video360: "wh-bt-n-360", name: "Whimsical Cottage, Blue & Teal", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/7sY5kw7E9gPY7WKdjUbwk0W" },
-      { files: ["wh-op1.jpg", "wh-op-n-front.jpg", "wh-op-n-3q.jpg", "wh-op-n-3q2.jpg", "wh-op-n-side.jpg", "wh-op-n-back.jpg", "wh-op-n-o.jpg", "wh-op-n-o2.jpg", "wh-op-n-size.jpg", "wh-op-n-bottom.jpg"], video360: "wh-op-n-360", name: "Whimsical Cottage, Orange & Purple", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/9B63coe2x2Z86SG4Nobwk0Y" },
       { files: ["wh-rb-1.jpg", "wh-rb-2.jpg", "wh-rb-3.jpg", "wh-rb-4.jpg", "wh-rb-n-f.jpg", "wh-rb-n-3q.jpg", "wh-rb-n-3q2.jpg", "wh-rb-n-s.jpg", "wh-rb-n-b.jpg", "wh-rb-n-o.jpg", "wh-rb-n-o2.jpg", "wh-rb-n-bottom.jpg"], video360: "wh-rb-n-360", name: "Whimsical Cottage, Blue & Red", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/8x2dR2e2x43c1ymgw6bwk17" },
       { files: ["wh-bn-1.jpg", "wh-bn-2.jpg", "wh-bn-3.jpg", "wh-bn-4.jpg", "wh-bn-n-f.jpg", "wh-bn-n-3q.jpg", "wh-bn-n-3q2.jpg", "wh-bn-n-s.jpg", "wh-bn-n-b.jpg", "wh-bn-n-o.jpg", "wh-bn-n-o2.jpg", "wh-bn-n-o3.jpg", "wh-bn-n-o4.jpg", "wh-bn-n-size.jpg", "wh-bn-n-bottom.jpg"], video360: "wh-bn-n-360", name: "Whimsical Cottage, Blue & Natural", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/4gM9AM9MharA7WK2Fgbwk19" },
       { files: ["photo-coming-soon.jpg"], name: "Whimsical Cottage, Burgundy & Natural", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", comingSoon: true }
@@ -155,13 +157,6 @@ const COLLECTIONS = [
         name: "Pueblo, Teal Door", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)",
         blurb: "A handmade Pueblo birdhouse with a teal arched door, built from cedar and finished to look like adobe, with hand-set viga beams, a rustic ladder, a tiny barrel and a real clay flower pot on the porch.",
         buyLink: "https://buy.stripe.com/aFaeV66A52Z83Gu7ZAbwk1d"
-      },
-      {
-        files: ["pueblo-turquoise-front.jpg", "pueblo-turquoise-3q.jpg", "pueblo-turquoise-side.jpg", "pueblo-turquoise-back.jpg", "pueblo-turquoise-outdoor1.jpg", "pueblo-turquoise-outdoor2.jpg", "pueblo-turquoise-scale.jpg", "pueblo-turquoise-bottom.jpg"],
-        video360: "pueblo-turquoise-360",
-        name: "Pueblo, Turquoise Door", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)",
-        blurb: "A handmade Pueblo birdhouse with a turquoise arched door, built from cedar and finished to look like adobe, with hand-set viga beams, a rustic ladder, a tiny barrel and a real clay flower pot on the porch.",
-        buyLink: "https://buy.stripe.com/00wcMYaQl57g3Gu7ZAbwk1e"
       }
     ]
   },
@@ -231,7 +226,7 @@ const COLLECTIONS = [
     extraNotes: [
       "What's in the box: a solid cedar birdhouse kit, all the hardware you need, a 12-color paint set, 2 paint brushes, and a step-by-step assembly video.",
       "Ordering more than one item? Email us and we'll send you a combined shipping quote.",
-      "Please allow 2 weeks for shipping and handling."
+      SHIP_NOTE
     ],
     video: {
       youtubeId: "4BCoJHyGFF4",
@@ -245,6 +240,41 @@ const COLLECTIONS = [
     ]
   }
 ];
+
+/* ==========================================================================
+   STOCK: the ONE place to update counts after each show.
+   Keys are the exact item names above. Set a number, or for color options
+   an object of { color: number }.  0 = "Sold out", 1-3 = "Only N left".
+   Also update the "Limit the number of payments" on the matching Stripe
+   Payment Link (see Director-Log 2026-12-07). Last count: Dec 7, 2026.
+   ========================================================================== */
+const STOCK = {
+  "General Store": 1, "The Saloon": 2, "Sheriff": 4, "Jail": 2, "Hotel": 0,
+  "Spanish Mission, Teal & Blue": 1, "Spanish Mission, Terra Cotta & Ochre": 3, "Spanish Mission, Red & Blue": 1,
+  "Spanish Mission, Ochre & Teal": 3, "Spanish Mission, Ochre & Terra Cotta": 3,
+  "Whimsical Cottage, Magenta & Lime Green": 3, "Whimsical Cottage, Purple & Teal": 3, "Whimsical Cottage, Blue & Teal": 1,
+  "Whimsical Cottage, Blue & Red": 4, "Whimsical Cottage, Blue & Natural": 5,
+  "Pueblo, Cobalt Blue Door": 3, "Pueblo, Red Door": 2, "Pueblo, Yellow Door": 2, "Pueblo, Teal Door": 2,
+  "Whimsical Tray Feeder, Magenta & Teal": 0, "Whimsical Tray Feeder, Blue & Teal": 1,
+  "Whimsical Tray Feeder, Blue & Natural": 0, "Whimsical Tray Feeder, Burgundy & Natural": 1,
+  "Garden Carry-All": { "Purple": 0, "Teal": 0, "Red": 1, "Yellow": 0, "Blue": 0 },
+  "Arizona License Plate Dust Pan": { "Purple": 5, "Teal": 4, "Red": 4, "Yellow": 0, "Blue": 2 },
+  "Cedar Keepsake Box": 5,
+  "Birdhouse Kit": 10
+};
+const SOLD_OUT_NOTE = "More coming in spring";
+COLLECTIONS.forEach(function(c){
+  c.items.forEach(function(it){
+    if(!(it.name in STOCK)){ if(it.buyLink && typeof console !== "undefined") console.warn("No STOCK entry for " + it.name); return; }
+    const st = STOCK[it.name];
+    if(typeof st === "object"){
+      it.options.forEach(function(o){ o.stock = st[o.label]; o.soldOut = !(st[o.label] > 0); });
+      it.soldOut = it.options.every(function(o){ return o.soldOut; });
+    } else {
+      it.stock = st; it.soldOut = !(st > 0);
+    }
+  });
+});
 
 const CONTACT_EMAIL = "nurtureyourjoy2026@gmail.com";
 

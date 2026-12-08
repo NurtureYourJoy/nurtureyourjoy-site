@@ -39,7 +39,8 @@
       '<select class="opt-select" aria-label="' + label + '"><option value="" selected disabled>Select&hellip;</option>' +
       item.options.map(function(o){
         const href = optHref(collectionName, item, o);
-        return '<option value="' + o.label.replace(/"/g, "&quot;") + '" data-href="' + href.replace(/"/g, "&quot;") + '" data-buy="' + (o.buyLink ? "1" : "0") + '">' + o.label + "</option>";
+        const tag = o.soldOut ? " (sold out)" : (o.stock > 0 && o.stock <= 3 ? " (only " + o.stock + " left)" : "");
+        return '<option value="' + o.label.replace(/"/g, "&quot;") + '" data-href="' + href.replace(/"/g, "&quot;") + '" data-buy="' + (o.buyLink ? "1" : "0") + '"' + (o.soldOut ? " disabled" : "") + '>' + o.label + tag + "</option>";
       }).join("") + "</select></label>";
   }
   document.addEventListener("change", function(e){
@@ -264,11 +265,13 @@
           if(item.comingSoon) piece.classList.add("is-soon");
           piece.innerHTML =
             '<div class="frame"><img loading="lazy" decoding="async" src="' + files[0] + '" alt="' + altText + '">' +
-            (item.soldOut ? '<span class="sold-badge">Sold out<br><small>More coming soon</small></span>' : "") + '</div>' +
+            (item.soldOut ? '<span class="sold-badge">Sold out<br><small>' + SOLD_OUT_NOTE + '</small></span>' : "") + '</div>' +
             thumbs +
             '<div class="info"><h4>' + item.name + "</h4>" +
             (item.blurb ? '<p class="blurb">' + item.blurb + "</p>" : "") +
             '<div class="price' + (price ? "" : " tbd") + '">' + (price || "Price on request") + "</div>" +
+            (!item.soldOut && item.stock > 0 && item.stock <= 3 ? '<div class="stock-note">Only ' + item.stock + ' left</div>' : "") +
+            (item.soldOut ? '<div class="stock-note is-out">Sold out &middot; ' + SOLD_OUT_NOTE + '</div>' : "") +
             shipNote +
             optionsHtml(c.name, item) + (item.options ? '<div class="opt-msg" role="alert"></div>' : "") +
             (item.comingSoon ? '<div class="actions"><a class="btn btn-small btn-ghost" href="mailto:' + CONTACT_EMAIL + "?subject=" + encodeURIComponent("Notify me: " + item.name) + '">Notify Me</a></div>' : "") +
