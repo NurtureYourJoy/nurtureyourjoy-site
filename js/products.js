@@ -64,8 +64,8 @@ const COLLECTIONS = [
     cover: "assets/collections-hero/hero-western.jpg",
     status: "live",
     items: [
-      { files: ["western-generalstore2-front.jpg", "western-generalstore2-front2.jpg", "western-generalstore2-side.jpg"], name: "General Store", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/8x25kwaQl2Z890O93Ebwk0f" },
-      { files: ["western-saloon2-front.jpg", "western-saloon2-front2.jpg", "western-saloon2-side.jpg"], name: "The Saloon", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/cNi5kwf6B7foel8enYbwk0i" },
+      { files: ["western-generalstore2-front.jpg", "western-generalstore2-front2.jpg", "western-generalstore2-side.jpg"], name: "General Store", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/bJefZa8Id7fo6SGbbMbwk1i" },
+      { files: ["western-saloon2-front.jpg", "western-saloon2-front2.jpg", "western-saloon2-side.jpg"], name: "The Saloon", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/28EaEQ1fL43ca4S2Fgbwk1h" },
       { files: ["western-sheriff-front.jpg", "western-sheriff-front2.jpg", "western-sheriff-side.jpg"], name: "Sheriff", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/7sYcMYcYtbvEfpc2Fgbwk0G" },
       { files: ["western-jail-front.jpg", "western-jail-front2.jpg", "western-jail-side.jpg"], name: "Jail", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/5kQ28k5w19nwcd07ZAbwk0H" },
       { files: ["western-hotel-front.jpg"], name: "Hotel", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/bJe9AM4rXeHQ4KydjUbwk0I" }
@@ -197,7 +197,7 @@ const COLLECTIONS = [
         options: [
           { label: "Purple", buyLink: "https://buy.stripe.com/dRmdR2bUp8js7WK7ZAbwk0w" },
           { label: "Teal", buyLink: "https://buy.stripe.com/aFa7sE3nT8jsa4S5Rsbwk0x" },
-          { label: "Red", buyLink: "https://buy.stripe.com/4gMfZa1fL8jsfpcenYbwk0y" },
+          { label: "Red", buyLink: "https://buy.stripe.com/00waEQaQlczI4Ky93Ebwk1g" },
           { label: "Yellow", buyLink: "https://buy.stripe.com/eVqfZa5w1dDM2Cq1Bcbwk0z" },
           { label: "Blue", buyLink: "https://buy.stripe.com/cNiaEQ1fL9nw4Ky2Fgbwk0P" }
         ]
