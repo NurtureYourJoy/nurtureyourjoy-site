@@ -259,7 +259,7 @@ const STOCK = {
   "Whimsical Tray Feeder, Blue & Natural": 0, "Whimsical Tray Feeder, Burgundy & Natural": 1,
   "Garden Carry-All": { "Purple": 0, "Teal": 0, "Red": 1, "Yellow": 0, "Blue": 0 },
   "Arizona License Plate Dust Pan": { "Purple": 5, "Teal": 4, "Red": 4, "Yellow": 0, "Blue": 2 },
-  "Cedar Keepsake Box": 5,
+  "Cedar Keepsake Box": 0,
   "Birdhouse Kit": 10
 };
 const SOLD_OUT_NOTE = "More coming in spring";
