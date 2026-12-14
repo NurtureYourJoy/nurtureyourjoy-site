@@ -252,7 +252,7 @@ const STOCK = {
   "General Store": 1, "The Saloon": 2, "Sheriff": 4, "Jail": 2, "Hotel": 0,
   "Spanish Mission, Teal & Blue": 1, "Spanish Mission, Terra Cotta & Ochre": 3, "Spanish Mission, Red & Blue": 1,
   "Spanish Mission, Ochre & Teal": 3, "Spanish Mission, Ochre & Terra Cotta": 3,
-  "Whimsical Cottage, Magenta & Lime Green": 3, "Whimsical Cottage, Purple & Teal": 3, "Whimsical Cottage, Blue & Teal": 1,
+  "Whimsical Cottage, Magenta & Lime Green": 3, "Whimsical Cottage, Purple & Teal": 3, "Whimsical Cottage, Blue & Teal": 0,
   "Whimsical Cottage, Blue & Red": 4, "Whimsical Cottage, Blue & Natural": 5,
   "Pueblo, Cobalt Blue Door": 3, "Pueblo, Red Door": 2, "Pueblo, Yellow Door": 2, "Pueblo, Teal Door": 2,
   "Whimsical Tray Feeder, Magenta & Teal": 0, "Whimsical Tray Feeder, Blue & Teal": 1,
