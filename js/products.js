@@ -250,7 +250,7 @@ const COLLECTIONS = [
    ========================================================================== */
 const STOCK = {
   "General Store": 1, "The Saloon": 2, "Sheriff": 4, "Jail": 2, "Hotel": 0,
-  "Spanish Mission, Teal & Blue": 1, "Spanish Mission, Terra Cotta & Ochre": 3, "Spanish Mission, Red & Blue": 1,
+  "Spanish Mission, Teal & Blue": 1, "Spanish Mission, Terra Cotta & Ochre": 3, "Spanish Mission, Red & Blue": 0,
   "Spanish Mission, Ochre & Teal": 3, "Spanish Mission, Ochre & Terra Cotta": 3,
   "Whimsical Cottage, Magenta & Lime Green": 3, "Whimsical Cottage, Purple & Teal": 3, "Whimsical Cottage, Blue & Teal": 0,
   "Whimsical Cottage, Blue & Red": 4, "Whimsical Cottage, Blue & Natural": 5,
