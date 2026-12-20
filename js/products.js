@@ -12,7 +12,7 @@
    ========================================================================== */
 
 /* Shipping + holiday cutoff line used on every collection. */
-const SHIP_NOTE = "In stock and ready to go: your order ships within 2 days of ordering. Order by December 13 for Christmas delivery (contiguous US).";
+const SHIP_NOTE = "In stock and ready to go. Orders placed Dec 22 - Dec 28 will ship Tue, Dec 29; all other orders ship within 2 days of ordering (contiguous US).";
 
 /* Notes appended to every collection's description, in this order. */
 const STANDARD_NOTES = [
@@ -116,8 +116,7 @@ const COLLECTIONS = [
       { files: ["wh-pt-1.jpg", "wh-pt-2.jpg", "wh-pt-3.jpg", "wh-pt-4.jpg", "wh-pt-n-f.jpg", "wh-pt-n-3q.jpg", "wh-pt-n-3q2.jpg", "wh-pt-n-s.jpg", "wh-pt-n-b.jpg", "wh-pt-n-o.jpg", "wh-pt-n-o2.jpg", "wh-pt-n-o3.jpg", "wh-pt-n-o4.jpg", "wh-pt-n-size.jpg", "wh-pt-n-bottm.jpg"], video360: "wh-pt-n-360", name: "Whimsical Cottage, Purple & Teal", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/8x2bIUf6B43c2Cq6Vwbwk0V" },
       { files: ["wh-bt-1.jpg", "wh-bt-2.jpg", "wh-bt-3.jpg", "wh-bt-4.jpg", "wh-bt-n-f.jpg", "wh-bt-n-3q.jpg", "wh-bt-n-s.jpg", "wh-bt-n-s2.jpg", "wh-bt-n-b.jpg", "wh-bt-n-o.jpg", "wh-bt-n-o2.jpg", "wh-bt-n-o3.jpg", "wh-bt-n-size.jpg", "wh-bt-n-bottom.jpg"], video360: "wh-bt-n-360", name: "Whimsical Cottage, Blue & Teal", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/7sY5kw7E9gPY7WKdjUbwk0W" },
       { files: ["wh-rb-1.jpg", "wh-rb-2.jpg", "wh-rb-3.jpg", "wh-rb-4.jpg", "wh-rb-n-f.jpg", "wh-rb-n-3q.jpg", "wh-rb-n-3q2.jpg", "wh-rb-n-s.jpg", "wh-rb-n-b.jpg", "wh-rb-n-o.jpg", "wh-rb-n-o2.jpg", "wh-rb-n-bottom.jpg"], video360: "wh-rb-n-360", name: "Whimsical Cottage, Blue & Red", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/8x2dR2e2x43c1ymgw6bwk17" },
-      { files: ["wh-bn-1.jpg", "wh-bn-2.jpg", "wh-bn-3.jpg", "wh-bn-4.jpg", "wh-bn-n-f.jpg", "wh-bn-n-3q.jpg", "wh-bn-n-3q2.jpg", "wh-bn-n-s.jpg", "wh-bn-n-b.jpg", "wh-bn-n-o.jpg", "wh-bn-n-o2.jpg", "wh-bn-n-o3.jpg", "wh-bn-n-o4.jpg", "wh-bn-n-size.jpg", "wh-bn-n-bottom.jpg"], video360: "wh-bn-n-360", name: "Whimsical Cottage, Blue & Natural", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/4gM9AM9MharA7WK2Fgbwk19" },
-      { files: ["photo-coming-soon.jpg"], name: "Whimsical Cottage, Burgundy & Natural", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", comingSoon: true }
+      { files: ["wh-bn-1.jpg", "wh-bn-2.jpg", "wh-bn-3.jpg", "wh-bn-4.jpg", "wh-bn-n-f.jpg", "wh-bn-n-3q.jpg", "wh-bn-n-3q2.jpg", "wh-bn-n-s.jpg", "wh-bn-n-b.jpg", "wh-bn-n-o.jpg", "wh-bn-n-o2.jpg", "wh-bn-n-o3.jpg", "wh-bn-n-o4.jpg", "wh-bn-n-size.jpg", "wh-bn-n-bottom.jpg"], video360: "wh-bn-n-360", name: "Whimsical Cottage, Blue & Natural", price: 60, shipping: "Plus $15 flat-rate shipping (contiguous US only)", buyLink: "https://buy.stripe.com/4gM9AM9MharA7WK2Fgbwk19" }
     ]
   },
   {
