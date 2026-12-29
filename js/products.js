@@ -12,7 +12,7 @@
    ========================================================================== */
 
 /* Shipping + holiday cutoff line used on every collection. */
-const SHIP_NOTE = "In stock and ready to go. Orders placed Dec 22 - Dec 28 will ship Tue, Dec 29; all other orders ship within 2 days of ordering (contiguous US).";
+const SHIP_NOTE = "In stock and ready to go: your order ships within 2 days of ordering (contiguous US).";
 
 /* Notes appended to every collection's description, in this order. */
 const STANDARD_NOTES = [

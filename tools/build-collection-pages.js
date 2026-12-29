@@ -226,7 +226,6 @@ ${headerHtml}
 
 <section class="section collection-section" style="padding-top:150px;padding-bottom:0;">
   <div class="wrap">
-    <p class="ship-banner"><strong>Wendy is spending Christmas with family!</strong> Orders placed Dec 22 - Dec 28 will ship Tue, Dec 29. Thank you for your patience. Merry Christmas from Nurture Your Joy!</p>
     ${henryBlock}
     <div class="section-head">
       <div class="txt">
