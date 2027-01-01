@@ -259,7 +259,7 @@ const STOCK = {
   "Garden Carry-All": { "Purple": 0, "Teal": 0, "Red": 1, "Yellow": 0, "Blue": 0 },
   "Arizona License Plate Dust Pan": { "Purple": 5, "Teal": 4, "Red": 4, "Yellow": 0, "Blue": 2 },
   "Cedar Keepsake Box": 11,
-  "Birdhouse Kit": 10
+  "Birdhouse Kit": 7
 };
 const SOLD_OUT_NOTE = "More coming in spring";
 COLLECTIONS.forEach(function(c){
