@@ -248,12 +248,12 @@ const COLLECTIONS = [
    Payment Link (see Director-Log 2026-12-07). Last count: Dec 7, 2026.
    ========================================================================== */
 const STOCK = {
-  "General Store": 1, "The Saloon": 2, "Sheriff": 4, "Jail": 2, "Hotel": 0,
+  "General Store": 1, "The Saloon": 1, "Sheriff": 5, "Jail": 1, "Hotel": 0,
   "Spanish Mission, Teal & Blue": 1, "Spanish Mission, Terra Cotta & Ochre": 3, "Spanish Mission, Red & Blue": 0,
   "Spanish Mission, Ochre & Teal": 3, "Spanish Mission, Ochre & Terra Cotta": 3,
-  "Whimsical Cottage, Magenta & Lime Green": 3, "Whimsical Cottage, Purple & Teal": 3, "Whimsical Cottage, Blue & Teal": 0,
-  "Whimsical Cottage, Blue & Red": 4, "Whimsical Cottage, Blue & Natural": 5,
-  "Pueblo, Cobalt Blue Door": 3, "Pueblo, Red Door": 2, "Pueblo, Yellow Door": 2, "Pueblo, Teal Door": 2,
+  "Whimsical Cottage, Magenta & Lime Green": 3, "Whimsical Cottage, Purple & Teal": 2, "Whimsical Cottage, Blue & Teal": 0,
+  "Whimsical Cottage, Blue & Red": 2, "Whimsical Cottage, Blue & Natural": 4,
+  "Pueblo, Cobalt Blue Door": 4, "Pueblo, Red Door": 2, "Pueblo, Yellow Door": 2, "Pueblo, Teal Door": 1,
   "Whimsical Tray Feeder, Magenta & Teal": 0, "Whimsical Tray Feeder, Blue & Teal": 1,
   "Whimsical Tray Feeder, Blue & Natural": 0, "Whimsical Tray Feeder, Burgundy & Natural": 1,
   "Garden Carry-All": { "Purple": 0, "Teal": 0, "Red": 1, "Yellow": 0, "Blue": 0 },
